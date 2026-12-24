@@ -47,7 +47,7 @@ flowchart LR
     C --> D[Flask sends assessment context<br/>to local Ollama model]
     D --> E[Qwen returns score<br/>and structured feedback]
     E --> F[Teacher reviews or adjusts result]
-    F --> G[Approved result is<br/>released to student]
+    F --> G[Approved result is<br/>released to student]<br>
 
 | Area | Technology |
 |---|---|
