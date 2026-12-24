@@ -49,6 +49,8 @@ flowchart LR
     E --> F[Teacher reviews or adjusts result]
     F --> G[Approved result is<br/>released to student]<br>
 
+## Technology Stack
+
 | Area | Technology |
 |---|---|
 | Frontend | HTML, CSS, JavaScript |
@@ -58,14 +60,19 @@ flowchart LR
 | Default model | Qwen2.5:3B |
 | PDF text extraction | pypdf |
 
-Requirements
+## Requirements
+
 - Windows 10 or 11
 - Python 3.10 or newer
 - Ollama installed and running
-- The qwen2.5:3b model downloaded through Ollama
+- The `qwen2.5:3b` model downloaded through Ollama
 - Internet access for initial package and model installation
+
 Ollama and the model weights are downloaded separately; they are not included in this repository.
 
+## Project Structure
+
+```text
 .
 ├── app.py
 ├── requirements.txt
@@ -90,8 +97,3 @@ Ollama and the model weights are downloaded separately; they are not included in
 │       └── main.js
 └── uploads/
 
-Academic project
-Project: AI-Assisted Evaluation of Descriptive Answers
-Project type: Minor Project
-Model runtime: Ollama
-Default model: Qwen2.5:3B
