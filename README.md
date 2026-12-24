@@ -5,7 +5,7 @@ GradeAI is a local web application developed as a minor project. It helps teache
 
 Teachers create questions with reference answers and maximum marks. Students submit answers through a separate portal. When a teacher starts an evaluation, GradeAI sends the assessment context to Ollama running **Qwen2.5:3B**. The AI score is provisional: a teacher reviews and approves the final result before it is shown to the student.
 
-## Features
+## ✨ Features
 
 ### Student portal
 - Register and sign in as a student
@@ -25,7 +25,7 @@ Teachers create questions with reference answers and maximum marks. Students sub
 - Review marks, criterion-wise scores, feedback, correct points, missing concepts and mistakes
 - Adjust marks and approve or release the final result
 
-### Shared IA evaluation scheme
+## 📝 Shared IA Evaluation Scheme
 
 Every question uses the same mark-scaled criteria:
 
@@ -38,7 +38,7 @@ Every question uses the same mark-scaled criteria:
 
 Teachers can add question-specific expected-concept notes to guide an evaluation.
 
-## Workflow
+## 🔄 Workflow
 
 ```mermaid
 flowchart LR
@@ -47,53 +47,4 @@ flowchart LR
     C --> D[Flask sends assessment context<br/>to local Ollama model]
     D --> E[Qwen returns score<br/>and structured feedback]
     E --> F[Teacher reviews or adjusts result]
-    F --> G[Approved result is<br/>released to student]<br>
-
-## Technology Stack
-
-| Area | Technology |
-|---|---|
-| Frontend | HTML, CSS, JavaScript |
-| Backend | Python, Flask |
-| Database | SQLite |
-| Local LLM runtime | Ollama |
-| Default model | Qwen2.5:3B |
-| PDF text extraction | pypdf |
-
-## Requirements
-
-- Windows 10 or 11
-- Python 3.10 or newer
-- Ollama installed and running
-- The `qwen2.5:3b` model downloaded through Ollama
-- Internet access for initial package and model installation
-
-Ollama and the model weights are downloaded separately; they are not included in this repository.
-
-## Project Structure
-
-```text
-.
-├── app.py
-├── requirements.txt
-├── .env.example
-├── setup_ollama_windows.ps1
-├── start_gradeai.bat
-├── install_dependencies.bat
-├── templates/
-│   ├── answer.html
-│   ├── base.html
-│   ├── error.html
-│   ├── index.html
-│   ├── login.html
-│   ├── register.html
-│   ├── review.html
-│   ├── student_dashboard.html
-│   └── teacher_dashboard.html
-├── static/
-│   ├── css/
-│   │   └── style.css
-│   └── js/
-│       └── main.js
-└── uploads/
-
+    F --> G[Approved result is<br/>released to student]
