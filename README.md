@@ -48,3 +48,49 @@ flowchart LR
     D --> E[Qwen returns score<br/>and structured feedback]
     E --> F[Teacher reviews or adjusts result]
     F --> G[Approved result is<br/>released to student]
+| Area | Technology |
+|---|---|
+| Frontend | HTML, CSS, JavaScript |
+| Backend | Python, Flask |
+| Database | SQLite |
+| Local LLM runtime | Ollama |
+| Default model | Qwen2.5:3B |
+| PDF text extraction | pypdf |
+
+Requirements
+- Windows 10 or 11
+- Python 3.10 or newer
+- Ollama installed and running
+- The qwen2.5:3b model downloaded through Ollama
+- Internet access for initial package and model installation
+Ollama and the model weights are downloaded separately; they are not included in this repository.
+
+.
+├── app.py
+├── requirements.txt
+├── .env.example
+├── setup_ollama_windows.ps1
+├── start_gradeai.bat
+├── install_dependencies.bat
+├── templates/
+│   ├── answer.html
+│   ├── base.html
+│   ├── error.html
+│   ├── index.html
+│   ├── login.html
+│   ├── register.html
+│   ├── review.html
+│   ├── student_dashboard.html
+│   └── teacher_dashboard.html
+├── static/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── main.js
+└── uploads/
+
+Academic project
+Project: AI-Assisted Evaluation of Descriptive Answers
+Project type: Minor Project
+Model runtime: Ollama
+Default model: Qwen2.5:3B
